@@ -4,7 +4,7 @@
 <kbd>→</kbd>	Jump to first input under selected tab  
 
 ### Dataset
-<kbd>F10</kbd>          Open the dataset picker
+<kbd>F10</kbd>          Open the dataset picker  
 <kbd>ctrl + n</kbd>	Add row to dataset  
 <kbd>ctrl + f</kbd>	Open / close carry forward window  
 <kbd>ctrl + h</kbd>	Open / close hide columns window  
